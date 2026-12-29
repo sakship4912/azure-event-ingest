@@ -1,0 +1,7 @@
+order_id,customer_id,amount,status
+A1001,C01,1499.00,placed
+A1002,C02,249.50,shipped
+A1003,,899.00,placed
+A1004,C04,-20.00,placed
+A1005,C05,3200.00,cancelled
+A1006,C06,75.25,lost

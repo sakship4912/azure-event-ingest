@@ -1,0 +1,5 @@
+payment_id,order_id,amount,method
+P501,A1001,1499.00,upi
+P502,A1002,249.505,card
+P503,A1005,3200.00,cheque
+P504,A1002,249.50,card

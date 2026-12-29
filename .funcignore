@@ -1,0 +1,6 @@
+.git*
+.venv
+infra
+samples
+tests
+requirements-dev.txt
